@@ -1,0 +1,67 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Bag Body (Orange Gradient) -->
+    <path android:pathData="M28,35 L80,35 L85,85 C85,88 83,90 80,90 L28,90 C25,90 23,88 23,85 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="54"
+                android:startY="35"
+                android:endX="54"
+                android:endY="90"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFF97426" />
+                <item android:offset="1.0" android:color="#FFF14A24" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Bag Bottom (Blue) -->
+    <path android:pathData="M23,75 L85,75 L85,85 C85,88 83,90 80,90 L28,90 C25,90 23,88 23,85 Z"
+        android:fillColor="#039BE5" />
+
+    <!-- Handles (Blue) -->
+    <path android:pathData="M40,35 C40,25 45,20 54,20 C63,20 68,25 68,35"
+        android:strokeColor="#0288D1"
+        android:strokeWidth="4"
+        android:strokeLineCap="round" />
+    <path android:pathData="M44,35 C44,28 48,24 54,24 C60,24 64,28 64,35"
+        android:strokeColor="#03A9F4"
+        android:strokeWidth="3"
+        android:strokeLineCap="round" />
+
+    <!-- Shoe (White) -->
+    <path android:pathData="M35,50 Q45,40 60,45 L58,55 Q45,52 35,58 Z"
+        android:fillColor="#FFFFFF" />
+    <path android:pathData="M40,52 L50,48"
+        android:strokeColor="#03A9F4"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round" />
+
+    <!-- Watch (Blue/Red) -->
+    <path android:pathData="M55,45 L65,75"
+        android:strokeColor="#E53935"
+        android:strokeWidth="8"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,60m-8,0a8,8 0 1,1 16,0a8,8 0 1,1 -16,0" />
+    <path
+        android:fillColor="#039BE5"
+        android:pathData="M60,60m-6,0a6,6 0 1,1 12,0a6,6 0 1,1 -12,0" />
+
+    <!-- T-Shirt (Green) -->
+    <path android:pathData="M70,55 L85,55 L88,65 L82,67 L82,80 L73,80 L73,67 L67,65 Z"
+        android:fillColor="#4CAF50" />
+
+    <!-- Sparkles -->
+    <path android:pathData="M20,45 L22,43 M22,47 L20,45" android:strokeColor="#FFC107" android:strokeWidth="2" android:strokeLineCap="round" />
+    <path android:pathData="M90,40 L92,38 M92,42 L90,40" android:strokeColor="#03A9F4" android:strokeWidth="2" android:strokeLineCap="round" />
+    <path android:pathData="M30,20 L32,18" android:strokeColor="#03A9F4" android:strokeWidth="2" android:strokeLineCap="round" />
+    <path android:pathData="M80,20 L82,18" android:strokeColor="#E53935" android:strokeWidth="2" android:strokeLineCap="round" />
+
+</vector>

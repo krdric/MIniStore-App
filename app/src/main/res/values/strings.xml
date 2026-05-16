@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">MiniStore</string>
+    <string name="welcome_message">Welcome to MiniStore!</string>
+    <string name="product_list_title">Our Products</string>
+    <string name="buy_now">Buy Now</string>
+    <string name="price_format">$%1$.2f</string>
+</resources>
